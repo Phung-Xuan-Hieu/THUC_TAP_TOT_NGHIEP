@@ -1,0 +1,114 @@
+﻿using Asm1C5_nqa.Context;
+using Asm1C5_nqa.Models;
+using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity.Pages.Manage;
+using System.Text;
+using System.Text.Json;
+
+namespace Asm1C5_nqa.Services
+{
+    public class AccountService : IAccountService
+    {
+        private readonly ApplicationDbContext _dbContext;
+        public AccountService(ApplicationDbContext dbContext)
+        {
+            _dbContext = dbContext;
+        }
+
+        public void CreateCartForUser(int userId)
+        {
+            var cart = new Cart
+            {
+                UserID = userId
+            };
+
+            _dbContext.Carts.Add(cart);
+            _dbContext.SaveChanges();
+        }
+
+        public User GetByUsername(string username)
+        {
+            return _dbContext.Users.FirstOrDefault(u => u.Username == username);
+        }
+
+        public bool Login(string username, string password)
+        {
+            var user = _dbContext.Users.SingleOrDefault(u => u.Username == username);
+
+            if (user == null)
+            {
+                throw new Exception("User is not exists.");
+            }
+
+            if (!password.Equals(user.Password))
+            {
+                throw new Exception("Password is not true.");
+            }
+
+            if (user.IsActive == false)
+            {
+                throw new Exception("Cannot login because this user is deactived.");
+            }
+
+            return true;
+        }
+
+        public bool Register(User registerUser)
+        {
+            if (_dbContext.Users.Any(u => u.Username == registerUser.Username))
+            {
+                throw new Exception("Username already exists.");
+            }
+
+            if (_dbContext.Users.Any(u => u.Email == registerUser.Email))
+            {
+                throw new Exception("Email already exists.");
+            }
+
+            _dbContext.Users.Add(registerUser);
+            _dbContext.SaveChanges();
+
+            CreateCartForUser(registerUser.UserID);
+
+            return true;
+        }
+
+        public void Update(User user)
+        {
+            _dbContext.Users.Update(user);
+            _dbContext.SaveChanges();
+        }
+
+        public string GetToken(string username, string password)
+        {
+            var handler = new HttpClientHandler();
+            handler.ServerCertificateCustomValidationCallback =
+                HttpClientHandler.DangerousAcceptAnyServerCertificateValidator;
+
+            using (var client = new HttpClient(handler))
+            {
+                var data = new
+                {
+                    username = username,
+                    password = password
+                };
+
+                var json = JsonSerializer.Serialize(data);
+
+                var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+                var response = client.PostAsync("https://localhost:7146/api/Auth/login", content).Result;
+
+                if (!response.IsSuccessStatusCode)
+                {
+                    return null;
+                }
+
+                var result = response.Content.ReadAsStringAsync().Result;
+
+                var doc = JsonDocument.Parse(result);
+
+                return doc.RootElement.GetProperty("token").GetString();
+            }
+        }
+    }
+}

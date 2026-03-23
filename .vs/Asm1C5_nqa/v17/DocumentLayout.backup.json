@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\food\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\food\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\shared\\_mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\shared\\_mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\wwwroot\\css\\neon-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\wwwroot\\css\\neon-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Food\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\Food\\Detail.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Food\\Detail.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\Food\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T03:03:19.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_MyLayout.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T02:48:27.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T02:48:20.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Asm1C5_nqa\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T02:42:05.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "neon-theme.css",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\css\\neon-theme.css",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\wwwroot\\css\\neon-theme.css",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\css\\neon-theme.css",
+              "RelativeToolTip": "Asm1C5_nqa\\wwwroot\\css\\neon-theme.css",
+              "ViewState": "AgIAAIgBAAAAAAAAAAAgwJwBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-02T03:01:45.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAJEAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T02:48:06.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

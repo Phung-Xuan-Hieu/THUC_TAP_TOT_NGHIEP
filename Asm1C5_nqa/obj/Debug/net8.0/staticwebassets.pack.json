@@ -1,0 +1,1561 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Asm1C5_nqa.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Asm1C5_nqa.bundle.scp.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\CHANGELOG.md",
+      "PackagePath": "staticwebassets\\admin\\CHANGELOG.md"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\LICENSE.md",
+      "PackagePath": "staticwebassets\\admin\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\README.md",
+      "PackagePath": "staticwebassets\\admin\\README.md"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\css\\demo.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\css\\demo.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\avatars\\1.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\avatars\\1.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\avatars\\5.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\avatars\\5.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\avatars\\6.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\avatars\\6.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\avatars\\7.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\avatars\\7.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\backgrounds\\18.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\backgrounds\\18.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\1.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\11.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\11.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\12.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\12.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\13.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\13.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\17.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\17.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\18.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\18.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\19.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\19.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\2.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\20.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\20.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\3.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\4.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\5.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\5.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\elements\\7.jpg",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\elements\\7.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\favicon\\favicon.ico",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\favicon\\favicon.ico"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\asana.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\asana.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\behance.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\behance.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\dribbble.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\dribbble.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\facebook.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\facebook.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\github.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\github.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\google.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\google.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\instagram.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\instagram.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\mailchimp.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\mailchimp.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\slack.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\slack.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\brands\\twitter.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\brands\\twitter.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\cc-primary.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\cc-primary.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\cc-success.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\cc-success.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\cc-warning.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\cc-warning.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\chart-success.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\chart-success.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\chart.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\chart.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\paypal.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\paypal.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\wallet-info.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\wallet-info.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\icons\\unicons\\wallet.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\icons\\unicons\\wallet.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\illustrations\\girl-doing-yoga-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\illustrations\\girl-doing-yoga-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\illustrations\\man-with-laptop-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\illustrations\\man-with-laptop-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\illustrations\\page-misc-error-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\illustrations\\page-misc-error-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\layouts\\layout-container-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\layouts\\layout-container-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\layouts\\layout-fluid-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\layouts\\layout-fluid-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\layouts\\layout-without-menu-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\layouts\\layout-without-menu-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\img\\layouts\\layout-without-navbar-light.png",
+      "PackagePath": "staticwebassets\\admin\\assets\\img\\layouts\\layout-without-navbar-light.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\config.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\config.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\dashboards-analytics.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\dashboards-analytics.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\extended-ui-perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\extended-ui-perfect-scrollbar.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\form-basic-inputs.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\form-basic-inputs.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\main.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\main.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\pages-account-settings-account.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\pages-account-settings-account.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\ui-modals.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\ui-modals.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\ui-popover.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\ui-popover.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\js\\ui-toasts.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\js\\ui-toasts.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\core.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\core.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\pages\\page-account-settings.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\pages\\page-account-settings.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\pages\\page-auth.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\pages\\page-auth.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\pages\\page-icons.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\pages\\page-icons.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\pages\\page-misc.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\pages\\page-misc.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\css\\theme-default.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\css\\theme-default.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.eot",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.eot"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.svg",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.svg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.ttf",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.ttf"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.woff",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.woff"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.woff2",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\fonts\\boxicons\\boxicons.woff2"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\js\\helpers.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\js\\helpers.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\js\\menu.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\js\\menu.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\apex-charts\\apex-charts.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\apex-charts\\apex-charts.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\apex-charts\\apexcharts.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\apex-charts\\apexcharts.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\highlight\\highlight-github.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\highlight\\highlight-github.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\highlight\\highlight.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\highlight\\highlight.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\highlight\\highlight.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\highlight\\highlight.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\jquery\\jquery.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\masonry\\masonry.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\masonry\\masonry.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\assets\\vendor\\libs\\popper\\popper.js",
+      "PackagePath": "staticwebassets\\admin\\assets\\vendor\\libs\\popper\\popper.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\build-config.js",
+      "PackagePath": "staticwebassets\\admin\\build-config.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\documentation.html",
+      "PackagePath": "staticwebassets\\admin\\documentation.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\fonts\\boxicons.scss",
+      "PackagePath": "staticwebassets\\admin\\fonts\\boxicons.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\gulpfile.js",
+      "PackagePath": "staticwebassets\\admin\\gulpfile.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\auth-forgot-password-basic.html",
+      "PackagePath": "staticwebassets\\admin\\html\\auth-forgot-password-basic.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\auth-login-basic.html",
+      "PackagePath": "staticwebassets\\admin\\html\\auth-login-basic.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\auth-register-basic.html",
+      "PackagePath": "staticwebassets\\admin\\html\\auth-register-basic.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\cards-basic.html",
+      "PackagePath": "staticwebassets\\admin\\html\\cards-basic.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\extended-ui-perfect-scrollbar.html",
+      "PackagePath": "staticwebassets\\admin\\html\\extended-ui-perfect-scrollbar.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\extended-ui-text-divider.html",
+      "PackagePath": "staticwebassets\\admin\\html\\extended-ui-text-divider.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\form-layouts-horizontal.html",
+      "PackagePath": "staticwebassets\\admin\\html\\form-layouts-horizontal.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\form-layouts-vertical.html",
+      "PackagePath": "staticwebassets\\admin\\html\\form-layouts-vertical.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\forms-basic-inputs.html",
+      "PackagePath": "staticwebassets\\admin\\html\\forms-basic-inputs.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\forms-input-groups.html",
+      "PackagePath": "staticwebassets\\admin\\html\\forms-input-groups.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\icons-boxicons.html",
+      "PackagePath": "staticwebassets\\admin\\html\\icons-boxicons.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\index.html",
+      "PackagePath": "staticwebassets\\admin\\html\\index.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\layouts-blank.html",
+      "PackagePath": "staticwebassets\\admin\\html\\layouts-blank.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\layouts-container.html",
+      "PackagePath": "staticwebassets\\admin\\html\\layouts-container.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\layouts-fluid.html",
+      "PackagePath": "staticwebassets\\admin\\html\\layouts-fluid.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\layouts-without-menu.html",
+      "PackagePath": "staticwebassets\\admin\\html\\layouts-without-menu.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\layouts-without-navbar.html",
+      "PackagePath": "staticwebassets\\admin\\html\\layouts-without-navbar.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\pages-account-settings-account.html",
+      "PackagePath": "staticwebassets\\admin\\html\\pages-account-settings-account.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\pages-account-settings-connections.html",
+      "PackagePath": "staticwebassets\\admin\\html\\pages-account-settings-connections.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\pages-account-settings-notifications.html",
+      "PackagePath": "staticwebassets\\admin\\html\\pages-account-settings-notifications.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\pages-misc-error.html",
+      "PackagePath": "staticwebassets\\admin\\html\\pages-misc-error.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\pages-misc-under-maintenance.html",
+      "PackagePath": "staticwebassets\\admin\\html\\pages-misc-under-maintenance.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\tables-basic.html",
+      "PackagePath": "staticwebassets\\admin\\html\\tables-basic.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-accordion.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-accordion.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-alerts.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-alerts.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-badges.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-badges.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-buttons.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-buttons.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-carousel.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-carousel.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-collapse.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-collapse.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-dropdowns.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-dropdowns.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-footer.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-footer.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-list-groups.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-list-groups.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-modals.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-modals.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-navbar.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-navbar.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-offcanvas.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-offcanvas.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-pagination-breadcrumbs.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-pagination-breadcrumbs.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-progress.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-progress.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-spinners.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-spinners.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-tabs-pills.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-tabs-pills.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-toasts.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-toasts.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-tooltips-popovers.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-tooltips-popovers.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\html\\ui-typography.html",
+      "PackagePath": "staticwebassets\\admin\\html\\ui-typography.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\index.html",
+      "PackagePath": "staticwebassets\\admin\\index.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\admin\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\js\\helpers.js",
+      "PackagePath": "staticwebassets\\admin\\js\\helpers.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\js\\menu.js",
+      "PackagePath": "staticwebassets\\admin\\js\\menu.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\apex-charts\\apex-charts.scss",
+      "PackagePath": "staticwebassets\\admin\\libs\\apex-charts\\apex-charts.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\apex-charts\\apexcharts.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\apex-charts\\apexcharts.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\highlight\\highlight-github.scss",
+      "PackagePath": "staticwebassets\\admin\\libs\\highlight\\highlight-github.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\highlight\\highlight.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\highlight\\highlight.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\highlight\\highlight.scss",
+      "PackagePath": "staticwebassets\\admin\\libs\\highlight\\highlight.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\jquery\\jquery.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\masonry\\masonry.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\masonry\\masonry.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\perfect-scrollbar\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\perfect-scrollbar\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\perfect-scrollbar\\perfect-scrollbar.scss",
+      "PackagePath": "staticwebassets\\admin\\libs\\perfect-scrollbar\\perfect-scrollbar.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\libs\\popper\\popper.js",
+      "PackagePath": "staticwebassets\\admin\\libs\\popper\\popper.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\package-lock.json",
+      "PackagePath": "staticwebassets\\admin\\package-lock.json"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\package.json",
+      "PackagePath": "staticwebassets\\admin\\package.json"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_accordion.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_accordion.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_alert.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_alert.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_badge.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_breadcrumb.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_button-group.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_button-group.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_buttons.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_buttons.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_card.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_card.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_carousel.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_carousel.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_close.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_close.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_dropdown.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_forms.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_functions.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_functions.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_include.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_include.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_list-group.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_list-group.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_mixins.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_mixins.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_modal.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_modal.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_nav.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_nav.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_navbar.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_navbar.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_offcanvas.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_pagination.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_popover.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_popover.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_progress.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_progress.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_reboot.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_reboot.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_root.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_root.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_spinners.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_spinners.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_tables.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_tables.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_toasts.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_toasts.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_tooltip.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_type.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_type.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_utilities-ltr.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_utilities-ltr.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_utilities.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_utilities.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\_variables.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\_variables.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_labels.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\forms\\_validation.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_badge.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_dropdown.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_navs.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_navs.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_progress.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_progress.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap-extended\\mixins\\_toasts.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap-extended\\mixins\\_toasts.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_bootstrap.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_bootstrap.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_colors.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_colors.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_app-brand.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_app-brand.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_avatar.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_avatar.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_base.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_base.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_common.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_common.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_footer.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_footer.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_include.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_include.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_layout.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_layout.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_menu.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_menu.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_mixins.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_mixins.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_text-divider.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_text-divider.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\_variables.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\_variables.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_app-brand.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_app-brand.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_avatar.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_avatar.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_footer.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_footer.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_menu.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_menu.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_navbar.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_navbar.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_components\\mixins\\_text-divider.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_components\\mixins\\_text-divider.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_custom-variables\\_bootstrap-extended.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_custom-variables\\_bootstrap-extended.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_custom-variables\\_components.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_custom-variables\\_components.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_custom-variables\\_libs.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_custom-variables\\_libs.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_custom-variables\\_pages.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_custom-variables\\_pages.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_custom-variables\\_support.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_custom-variables\\_support.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_theme\\_common.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_theme\\_common.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\_theme\\_theme.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\_theme\\_theme.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\core.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\core.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\pages\\page-account-settings.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\pages\\page-account-settings.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\pages\\page-auth.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\pages\\page-auth.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\pages\\page-icons.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\pages\\page-icons.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\pages\\page-misc.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\pages\\page-misc.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\scss\\theme-default.scss",
+      "PackagePath": "staticwebassets\\admin\\scss\\theme-default.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\tasks\\build.js",
+      "PackagePath": "staticwebassets\\admin\\tasks\\build.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\tasks\\prod.js",
+      "PackagePath": "staticwebassets\\admin\\tasks\\prod.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\webpack.config.js",
+      "PackagePath": "staticwebassets\\admin\\webpack.config.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\admin\\yarn.lock",
+      "PackagePath": "staticwebassets\\admin\\yarn.lock"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\about.jpg",
+      "PackagePath": "staticwebassets\\img\\about.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\img\\blog-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\img\\blog-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\blog-3.jpg",
+      "PackagePath": "staticwebassets\\img\\blog-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\blog-4.jpg",
+      "PackagePath": "staticwebassets\\img\\blog-4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\carousel-1.jpg",
+      "PackagePath": "staticwebassets\\img\\carousel-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\carousel-2.jpg",
+      "PackagePath": "staticwebassets\\img\\carousel-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\carousel-3.jpg",
+      "PackagePath": "staticwebassets\\img\\carousel-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\combo_burger.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\combo_burger.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\combo_pasta.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\combo_pasta.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\combo_pizza.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\combo_pizza.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\combo_steak.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\combo_steak.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\combo_sushi.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\combo_sushi.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\test combo 2.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\test combo 2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\combos\\test combo 3.jpg",
+      "PackagePath": "staticwebassets\\img\\combos\\test combo 3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\feature-1.jpg",
+      "PackagePath": "staticwebassets\\img\\feature-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\feature-2.jpg",
+      "PackagePath": "staticwebassets\\img\\feature-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\feature-3.jpg",
+      "PackagePath": "staticwebassets\\img\\feature-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\feature-4.jpg",
+      "PackagePath": "staticwebassets\\img\\feature-4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\burger.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\burger.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\coffee.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\coffee.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\icecream.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\icecream.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\pasta.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\pasta.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\pizza.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\pizza.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\salad.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\salad.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\sandwich.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\sandwich.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\steak.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\steak.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\sushi.jpeg",
+      "PackagePath": "staticwebassets\\img\\foods\\sushi.jpeg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\tea.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\tea.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\test 3.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\test 3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\foods\\test 4.jpg",
+      "PackagePath": "staticwebassets\\img\\foods\\test 4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-beverage-img.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-beverage-img.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-beverage.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-beverage.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-burger-img.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-burger-img.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-burger.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-burger.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-snack-img.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-snack-img.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\menu-snack.jpg",
+      "PackagePath": "staticwebassets\\img\\menu-snack.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\page-header.jpg",
+      "PackagePath": "staticwebassets\\img\\page-header.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\post-1.jpg",
+      "PackagePath": "staticwebassets\\img\\post-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\post-2.jpg",
+      "PackagePath": "staticwebassets\\img\\post-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\post-3.jpg",
+      "PackagePath": "staticwebassets\\img\\post-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\post-4.jpg",
+      "PackagePath": "staticwebassets\\img\\post-4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\post-5.jpg",
+      "PackagePath": "staticwebassets\\img\\post-5.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\single.jpg",
+      "PackagePath": "staticwebassets\\img\\single.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\team-1.jpg",
+      "PackagePath": "staticwebassets\\img\\team-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\team-2.jpg",
+      "PackagePath": "staticwebassets\\img\\team-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\team-3.jpg",
+      "PackagePath": "staticwebassets\\img\\team-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\team-4.jpg",
+      "PackagePath": "staticwebassets\\img\\team-4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\testimonial-1.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonial-1.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\testimonial-2.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonial-2.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\testimonial-3.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonial-3.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\testimonial-4.jpg",
+      "PackagePath": "staticwebassets\\img\\testimonial-4.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\img\\user.jpg",
+      "PackagePath": "staticwebassets\\img\\user.jpg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\lib\\animate\\animate.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\animate\\animate.min.css",
+      "PackagePath": "staticwebassets\\lib\\animate\\animate.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\easing\\easing.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\easing\\easing.min.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\backup.txt",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\backup.txt"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\Flaticon.eot",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\Flaticon.eot"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\Flaticon.svg",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\Flaticon.svg"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\Flaticon.ttf",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\Flaticon.ttf"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\Flaticon.woff",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\Flaticon.woff"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\Flaticon.woff2",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\Flaticon.woff2"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\_flaticon.scss",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\_flaticon.scss"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\flaticon.css",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\flaticon.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\font\\flaticon.html",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\font\\flaticon.html"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\flaticon\\license\\license.pdf",
+      "PackagePath": "staticwebassets\\lib\\flaticon\\license\\license.pdf"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\ajax-loader.gif"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.carousel.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.carousel.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.default.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.default.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.default.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.default.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.green.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.green.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.green.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.green.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\assets\\owl.video.play.png",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.video.play.png"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\owl.carousel.js",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\owl.carousel.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\owlcarousel\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\owl.carousel.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\css\\tempusdominus-bootstrap-4.min.css"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\js\\moment-timezone.min.js",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\js\\moment-timezone.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\js\\moment.min.js",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\js\\moment.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js",
+      "PackagePath": "staticwebassets\\lib\\tempusdominus\\js\\tempusdominus-bootstrap-4.min.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\mail\\contact.js",
+      "PackagePath": "staticwebassets\\mail\\contact.js"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\mail\\contact.php",
+      "PackagePath": "staticwebassets\\mail\\contact.php"
+    },
+    {
+      "Id": "F:\\Asm1C5_nqa\\Asm1C5_nqa\\wwwroot\\mail\\jqBootstrapValidation.min.js",
+      "PackagePath": "staticwebassets\\mail\\jqBootstrapValidation.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Asm1C5_nqa.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Asm1C5_nqa.props",
+      "PackagePath": "build\\Asm1C5_nqa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Asm1C5_nqa.props",
+      "PackagePath": "buildMultiTargeting\\Asm1C5_nqa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Asm1C5_nqa.props",
+      "PackagePath": "buildTransitive\\Asm1C5_nqa.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

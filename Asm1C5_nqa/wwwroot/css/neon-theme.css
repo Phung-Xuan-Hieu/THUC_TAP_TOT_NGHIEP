@@ -1,0 +1,438 @@
+﻿:root {
+    --neon-blue: #00faff;
+    --neon-pink: #ff00e5;
+    --neon-purple: #9900ff;
+    --neon-green: #39ff14;
+    --dark-bg: #0a0f1c;
+    --mid-bg: #1c1f2e;
+}
+
+/* ========== ANIMATIONS ========== */
+
+@keyframes sweep-glow {
+    0% {
+        box-shadow: 0 0 5px var(--neon-blue), inset 0 0 0 transparent;
+    }
+
+    50% {
+        box-shadow: 0 0 15px var(--neon-pink), inset 0 0 10px var(--neon-blue);
+    }
+
+    100% {
+        box-shadow: 0 0 5px var(--neon-blue), inset 0 0 0 transparent;
+    }
+}
+
+@keyframes text-shimmer {
+    0% {
+        background-position: -100%;
+    }
+
+    100% {
+        background-position: 200%;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+}
+
+@keyframes border-scan {
+    0% {
+        box-shadow: 0 0 10px var(--neon-blue);
+    }
+
+    50% {
+        box-shadow: 0 0 25px var(--neon-pink);
+    }
+
+    100% {
+        box-shadow: 0 0 10px var(--neon-blue);
+    }
+}
+
+/* ========== GENERAL ========== */
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--neon-blue);
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ========== NAVBAR + MENU ========== */
+
+.layout-navbar,
+.navbar {
+    background: linear-gradient(90deg, var(--neon-purple), var(--mid-bg));
+    border-bottom: 2px solid var(--neon-pink);
+    animation: sweep-glow 5s infinite;
+}
+
+.layout-menu,
+.menu-inner {
+    background-color: #141420;
+    box-shadow: inset 0 0 20px var(--neon-purple);
+    animation: sweep-glow 6s infinite alternate;
+}
+
+.menu-header-text {
+    color: var(--neon-green);
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: text-shimmer 4s linear infinite;
+    background-size: 200% auto;
+}
+
+.menu-link {
+    color: var(--neon-blue);
+    border-radius: 8px;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+    .menu-link::after {
+        content: '';
+        position: absolute;
+        height: 2px;
+        width: 0%;
+        bottom: 0;
+        left: 0;
+        background: var(--neon-pink);
+        transition: width 0.4s ease-in-out;
+    }
+
+    .menu-link:hover::after {
+        width: 100%;
+    }
+
+    .menu-link:hover,
+    .menu-item.active > .menu-link {
+        background-color: #29294d !important;
+        color: var(--neon-pink) !important;
+        animation: border-scan 2s infinite;
+    }
+
+/* ========== BUTTONS ========== */
+
+.btn-primary {
+    background-color: var(--neon-pink);
+    border: 1px solid var(--neon-blue);
+    color: #fff;
+    text-shadow: 0 0 5px white;
+    box-shadow: 0 0 12px var(--neon-pink);
+    animation: pulse 2.5s infinite;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary:hover {
+        background-color: var(--neon-blue);
+        color: #000;
+        box-shadow: 0 0 15px var(--neon-blue), 0 0 25px var(--neon-pink);
+    }
+
+/* ========== CARDS & FORM ========== */
+
+.card,
+.table,
+.form-control {
+    background-color: var(--mid-bg);
+    color: var(--neon-blue);
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 20px var(--neon-blue);
+    animation: sweep-glow 6s infinite;
+}
+
+input,
+select,
+textarea {
+    background-color: transparent;
+    color: var(--neon-blue);
+    border: 1px solid var(--neon-pink);
+    box-shadow: 0 0 8px var(--neon-pink);
+    transition: 0.3s ease-in-out;
+}
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: var(--neon-green);
+        box-shadow: 0 0 15px var(--neon-green);
+    }
+
+/* ========== FOOTER ========== */
+
+.content-footer {
+    background-color: var(--mid-bg);
+    color: var(--neon-blue);
+    border-top: 2px solid var(--neon-pink);
+    box-shadow: 0 -2px 20px var(--neon-purple);
+    animation: sweep-glow 7s infinite;
+}
+
+/* ========== SCROLLBAR ========== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e2e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    box-shadow: 0 0 10px var(--neon-purple);
+}
+
+.neon-logo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: floatLogo 6s ease-in-out infinite;
+    margin-top: 20px;
+}
+
+.neon-burger-logo {
+    width: 120px;
+    filter: drop-shadow(0 0 8px #00faff) drop-shadow(0 0 16px #ff00e5);
+    animation: pulseGlow 3s infinite;
+}
+
+.app-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #00faff;
+    text-shadow: 0 0 5px #ff00e5, 0 0 10px #ff00e5, 0 0 20px #00faff;
+    animation: neonTextWave 5s linear infinite;
+}
+
+/* Animation hiệu ứng sống động */
+@keyframes pulseGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 6px #ff00e5) drop-shadow(0 0 12px #00faff);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 12px #00faff) drop-shadow(0 0 24px #ff00e5);
+    }
+}
+
+@keyframes floatLogo {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes neonTextWave {
+    0% {
+        text-shadow: 0 0 5px #00faff, 0 0 10px #00faff, 0 0 15px #ff00e5;
+    }
+
+    50% {
+        text-shadow: 0 0 10px #ff00e5, 0 0 20px #00faff, 0 0 25px #ff00e5;
+    }
+
+    100% {
+        text-shadow: 0 0 5px #00faff, 0 0 10px #ff00e5, 0 0 15px #00faff;
+    }
+}
+
+.app-brand.demo {
+    background-color: #0f0f1b; /* nền đen phía sau logo */
+    padding: 10px 15px;
+    border-bottom: 1px solid #222;
+    display: flex;
+    align-items: center;
+}
+
+.neon-logo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.neon-burger-logo {
+    width: 60px; /* Giảm kích thước logo */
+    height: auto;
+/*    filter: drop-shadow(0 0 6px #00faff) drop-shadow(0 0 12px #ff00e5);*/
+    animation: pulseGlow 3s infinite;
+}
+
+.app-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    color: #00faff;
+    text-shadow: 0 0 5px #ff00e5, 0 0 10px #00faff, 0 0 15px #ff00e5;
+    margin: 4px 0 0 0;
+    animation: neonTextWave 4s linear infinite;
+}
+
+.app-brand-text.demo {
+    color: #ff00e5;
+    text-shadow: 0 0 6px #ff00e5, 0 0 12px #00faff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Animations giữ nguyên */
+@keyframes pulseGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 6px #ff00e5) drop-shadow(0 0 12px #00faff);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 12px #00faff) drop-shadow(0 0 24px #ff00e5);
+    }
+}
+
+@keyframes neonTextWave {
+    0% {
+        text-shadow: 0 0 5px #00faff, 0 0 10px #00faff;
+    }
+
+    50% {
+        text-shadow: 0 0 15px #ff00e5, 0 0 20px #00faff;
+    }
+
+    100% {
+        text-shadow: 0 0 5px #00faff, 0 0 10px #ff00e5;
+    }
+}
+
+.neon-burger-logo {
+    display: block;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+    vertical-align: middle;
+}
+
+.neon-burger-logo {
+    height: 60px;
+    margin-top: -6px; /* đẩy logo lên nếu ảnh có viền trắng ảo */
+}
+
+.neon-footer {
+    background-color: #0f0f1b;
+    border-top: 2px solid #ff00e5;
+    box-shadow: 0 -2px 25px #ff00e5;
+    color: #00faff;
+    text-shadow: 0 0 5px #00faff, 0 0 10px #ff00e5;
+    font-family: 'Orbitron', sans-serif;
+    animation: footerGlow 6s ease-in-out infinite;
+    background-color: #0f0f1b !important;
+}
+
+.neon-footer-link {
+  color: #ff00e5;
+  text-decoration: none;
+  text-shadow: 0 0 6px #ff00e5, 0 0 12px #00faff;
+  transition: all 0.3s ease-in-out;
+
+}
+
+.neon-footer-link:hover {
+  color: #00faff;
+  text-shadow: 0 0 10px #00faff, 0 0 20px #ff00e5;
+  transform: scale(1.05);
+}
+
+/* Animation neon glow footer */
+@keyframes footerGlow {
+  0%, 100% {
+    box-shadow: 0 -2px 15px #ff00e5;
+    text-shadow: 0 0 5px #00faff, 0 0 10px #ff00e5;
+  }
+  50% {
+    box-shadow: 0 -2px 25px #00faff;
+    text-shadow: 0 0 10px #ff00e5, 0 0 20px #00faff;
+  }
+}
+
+.neon-navbar {
+    background: linear-gradient(90deg, #7a00cc, #1a1a2e);
+    border-bottom: 2px solid #ff00e5;
+    box-shadow: 0 0 20px #ff00e5, 0 0 40px #00faff;
+    animation: glowNavbar 6s ease-in-out infinite;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 1000;
+}
+
+.navbar-nav-right .nav-item i {
+    color: #00faff;
+    text-shadow: 0 0 5px #00faff;
+}
+
+.navbar-nav-right input[type="text"] {
+    background-color: transparent;
+    color: #00faff;
+    border-bottom: 1px solid #ff00e5;
+    box-shadow: 0 0 5px #ff00e5;
+    transition: all 0.3s ease;
+}
+
+    .navbar-nav-right input[type="text"]::placeholder {
+        color: #7effff;
+        opacity: 0.8;
+    }
+
+    .navbar-nav-right input[type="text"]:focus {
+        outline: none;
+        border-bottom: 1px solid #00faff;
+        box-shadow: 0 0 10px #00faff;
+    }
+
+/* Avatar glowing */
+.avatar.avatar-online img {
+    border: 2px solid #00faff;
+    box-shadow: 0 0 8px #00faff, 0 0 16px #ff00e5;
+    transition: transform 0.3s ease;
+}
+
+    .avatar.avatar-online img:hover {
+        transform: scale(1.05);
+    }
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: #141420;
+    border: 1px solid #00faff;
+    box-shadow: 0 0 20px #00faff;
+}
+
+.dropdown-item {
+    color: #ff00e5;
+    transition: all 0.2s ease;
+}
+
+    .dropdown-item:hover {
+        background-color: #1f1f2e;
+        color: #00faff;
+        text-shadow: 0 0 6px #00faff, 0 0 10px #ff00e5;
+    }
+
+/* Navbar animation */
+@keyframes glowNavbar {
+    0%, 100% {
+        box-shadow: 0 0 20px #ff00e5, 0 0 40px #00faff;
+    }
+
+    50% {
+        box-shadow: 0 0 30px #00faff, 0 0 60px #ff00e5;
+    }
+}

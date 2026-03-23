@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\shared\\_mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\shared\\_mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA75273E-E4B3-40A8-B831-FC1FEA32BB9C}|Solution Items{AA75273E-E4B3-40A8-B831-FC1FEA32BB9C}|D:\\BaiTap\\C#4\\Asm1C5_nqa\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{AA75273E-E4B3-40A8-B831-FC1FEA32BB9C}|Solution Items{AA75273E-E4B3-40A8-B831-FC1FEA32BB9C}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\asm1c5_nqa\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A954BF0-383A-4A60-9EF4-1CC38EFE0BB2}|Asm1C5_nqa\\Asm1C5_nqa.csproj|solutionrelative:asm1c5_nqa\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42398D2-57A9-419F-89E5-8B3F64E7F0B5}|FastFood.Tests\\FastFood.Tests.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\fastfood.tests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42398D2-57A9-419F-89E5-8B3F64E7F0B5}|FastFood.Tests\\FastFood.Tests.csproj|solutionrelative:fastfood.tests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42398D2-57A9-419F-89E5-8B3F64E7F0B5}|FastFood.Tests\\FastFood.Tests.csproj|d:\\baitap\\c#4\\asm1c5_nqa\\fastfood.tests\\cartservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42398D2-57A9-419F-89E5-8B3F64E7F0B5}|FastFood.Tests\\FastFood.Tests.csproj|solutionrelative:fastfood.tests\\cartservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_MyLayout.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\Shared\\_MyLayout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAIYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T02:09:02.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T02:08:26.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Asm1C5_nqa\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T02:08:10.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAEwBAAAAAAAAAAAIwGQBAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-14T01:47:21.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Asm1C5_nqa\\Services\\OrderService.cs",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\Asm1C5_nqa\\Services\\OrderService.cs",
+              "RelativeToolTip": "Asm1C5_nqa\\Services\\OrderService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:38:41.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderServiceTests.cs",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\FastFood.Tests\\OrderServiceTests.cs",
+              "RelativeDocumentMoniker": "FastFood.Tests\\OrderServiceTests.cs",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\FastFood.Tests\\OrderServiceTests.cs",
+              "RelativeToolTip": "FastFood.Tests\\OrderServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:11:20.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartServiceTests.cs",
+              "DocumentMoniker": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\FastFood.Tests\\CartServiceTests.cs",
+              "RelativeDocumentMoniker": "FastFood.Tests\\CartServiceTests.cs",
+              "ToolTip": "D:\\BaiTap\\C#4\\Asm1C5_nqa\\FastFood.Tests\\CartServiceTests.cs",
+              "RelativeToolTip": "FastFood.Tests\\CartServiceTests.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAA4wBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:10:25.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
